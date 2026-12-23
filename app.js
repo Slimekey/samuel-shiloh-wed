@@ -7,7 +7,7 @@
  */
 
 // Public submission endpoint; the private tracker is never exposed.
-const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbySW-qQZQsF6uH6kxPLhSb7GpwY7287PsuTTht1FCLO4iiCfZDei7cCJbshl4O9UNDUEQ/exec';
+const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzwIturMbdWWk-1sJbXtXPzAXWSgwHM8pIJMMyEiSRJt-z4ImCHEFvgFEeJxxDzjPAK/exec';
 // Private mode and some in-app browsers deny persistent storage.
 const memoryStorage = {};
 const safeStorage = {
