@@ -1,9 +1,9 @@
 /**
- * TAKUDZWA MWASHITA & HULDER JONGWE - RSVP WEDDING PORTAL
- * Date: 6 January 2027 (10:00 AM – 5:00 PM)
- * RSVP Deadline: 20 December 2026
- * Contacts: Rufaro Govere (+263773571221) & Hulder Jongwe (+263787896967)
- * Strictly by invitation only & Strictly No Children
+ * SAMUEL BAKACHEZA & SHILOH MUDIWA - RSVP WEDDING PORTAL
+ * Date: 22 February 2027 (10:00 AM – 5:00 PM)
+ * RSVP Deadline: 31 January 2026
+ * Contacts: Levi Bakachesa (+263783439764) & Billionaire Shepherd Mudiwa (+263776122670)
+ * Strictly by invitation only 
  */
 
 // Public submission endpoint; the private tracker is never exposed.
@@ -540,7 +540,7 @@ function initCalendarLinks() {
     const title = encodeURIComponent('Wedding: Samuel Bakacheza & Shiloh Mudiwa');
     const details = encodeURIComponent('Wedding Celebration for Samuel Bakacheza & Shiloh Mudiwa.\nTime: 10:00 AM – 5:00 PM.\nStrictly by invitation only .\nDress Code: Lavender Shades & Formal Elegance.');
     const location = encodeURIComponent('Harare, Zimbabwe');
-    const dates = '20270106T080000Z/20270106T150000Z';
+    const dates = '20270222T080000Z/20270222T150000Z';
 
     if (googleCalLink) {
         googleCalLink.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
@@ -559,15 +559,15 @@ function generateICSFile() {
     const icsContent = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
-        'PRODID:-//Takudzwa and Hulder Wedding//EN',
+        'PRODID:-//Samuel and Shiloh Wedding//EN',
         'CALSCALE:GREGORIAN',
         'METHOD:PUBLISH',
         'BEGIN:VEVENT',
-        'SUMMARY:Wedding of Takudzwa Mwashita & Hulder Jongwe',
-        'DESCRIPTION:Celebration of the Marriage of Takudzwa Mwashita and Hulder Jongwe. 10:00 AM - 5:00 PM. Strictly by invitation only & Strictly No Children.',
+        'SUMMARY:Wedding of Samuel Bakacheza & Shiloh Mudiwa',
+        'DESCRIPTION:Celebration of the Marriage of Samuel Bakachezaand Shiloh Mudiwa. 10:00 AM - 5:00 PM. Strictly by invitation only',
         'LOCATION:Harare, Zimbabwe',
-        'DTSTART:20270106T080000Z',
-        'DTEND:20270106T150000Z',
+        'DTSTART:20270222T080000Z',
+        'DTEND:20270222T150000Z',
         'STATUS:CONFIRMED',
         'END:VEVENT',
         'END:VCALENDAR'
@@ -577,7 +577,7 @@ function generateICSFile() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', 'Takudzwa_Hulder_Wedding_2027.ics');
+    link.setAttribute('download', 'Samuel_Shiloh_Wedding_2027.ics');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
