@@ -564,7 +564,7 @@ function generateICSFile() {
         'METHOD:PUBLISH',
         'BEGIN:VEVENT',
         'SUMMARY:Wedding of Samuel Bakacheza & Shiloh Mudiwa',
-        'DESCRIPTION:Celebration of the Marriage of Samuel Bakachezaand Shiloh Mudiwa. 10:00 AM - 5:00 PM. Strictly by invitation only',
+        'DESCRIPTION:Celebration of the Marriage of Samuel Bakacheza and Shiloh Mudiwa. 10:00 AM - 5:00 PM. Strictly by invitation only',
         'LOCATION:Harare, Zimbabwe',
         'DTSTART:20270222T080000Z',
         'DTEND:20270222T150000Z',
