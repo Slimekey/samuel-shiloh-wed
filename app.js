@@ -148,7 +148,7 @@ function initInvitationGate() {
         try {
             // This is a browser-level invitation gate, not server-side authorization.
             // This existing client-side gate does not require Web Crypto support.
-            if (input.value !== 'takuhulder') {
+            if (input.value !== 'samuelshiloh') {
                 error.textContent = 'That password does not match. Please check your invitation and try again.';
                 input.setAttribute('aria-invalid', 'true');
                 input.focus();
