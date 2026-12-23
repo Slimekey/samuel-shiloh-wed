@@ -32,6 +32,38 @@
         #unlockInvitationBtn { margin-top:12px; padding:16px; width:100%; background:#c59b27; border:0; border-radius:12px; font-size:16px; }
     </style>
     <link rel="stylesheet" href="style.css?v=20261006-16">
+
+    <style id="samuel-shiloh-wedding-theme">
+        :root {
+            --ss-sage: #A7B5A2;
+            --ss-lavender: #C9C2DB;
+            --ss-lilac: #B4A7C8;
+            --ss-eucalyptus: #7E9187;
+            --ss-ivory: #FBF7F2;
+            --ss-ink: #344238;
+        }
+        body { background-color: var(--ss-ivory); }
+        .top-nav { background: linear-gradient(105deg, #344238, #53675B) !important; }
+        .nav-brand span, .sub-header, .section-header h2,
+        .story-card h2, .couple-signature h3 { color: var(--ss-lilac); }
+        .btn-primary-gold, .btn-submit-gold, #unlockInvitationBtn {
+            background: linear-gradient(120deg, var(--ss-sage), var(--ss-eucalyptus)) !important;
+            border-color: var(--ss-sage) !important;
+            color: #fff !important;
+        }
+        .btn-secondary-brown, .btn-primary-brown {
+            background: var(--ss-eucalyptus) !important;
+            border-color: var(--ss-sage) !important;
+            color: #fff !important;
+        }
+        .glass-card, .detail-card, .contact-card, .rsvp-container, .story-card {
+            border-color: rgba(126,145,135,.45) !important;
+        }
+        .tag-badge, .gold-tag { background: var(--ss-lavender) !important; color: #344238 !important; }
+        .main-footer { background: #344238 !important; }
+        .swatch-item.active { outline-color: var(--ss-lilac) !important; }
+    </style>
+
 </head>
 <body>
     <div class="invitation-gate" id="invitationGate">
@@ -65,7 +97,7 @@
 
     <!-- Sticky Navigation Bar -->
     <header class="top-nav">
-        <div class="nav-brand">Takudzwa <span>&amp;</span> Hulder</div>
+        <div class="nav-brand">Samuel <span>&amp;</span> Shiloh</div>
         <nav class="nav-links">
             <a href="#hero">The Card</a>
             <a href="#palette">Colours</a>
@@ -112,19 +144,19 @@
             </div>
         </section>
 
-        <!-- BROWN SHADES & DRESS CODE COLOR PALETTE -->
+        <!-- LAVENDER & SAGE GREEN WEDDING COLOR PALETTE -->
         <section id="palette" class="palette-section">
             <div class="section-header">
                 <span class="sub-header">ATTIRE & MOODBOARD</span>
-                <h2>Brown Shades & Dress Code</h2>
-                <p class="section-desc">We invite our guests to dress in sophisticated shades of brown, champagne, and warm neutral tones.</p>
+                <h2>Lavender & Sage Green Elegance</h2>
+                <p class="section-desc">We invite our guests to celebrate in refined shades of lavender and sage green, complemented by soft ivory and muted eucalyptus.</p>
             </div>
 
             <div class="palette-container">
                 <!-- Swatch Photo Showcase -->
                 <div class="palette-visual-card" id="openSwatchZoomBtn">
                     <div class="swatch-image-wrapper">
-                        <img src="assets/brown_shades_swatches.jpg" alt="Brown Shades Wedding Fabric Swatches" class="swatch-img" id="swatchZoomImg">
+                        <div class="swatch-img" id="swatchZoomImg" role="img" aria-label="Official lavender, sage green, lilac, eucalyptus and ivory wedding colour palette" style="min-height:260px;background:linear-gradient(135deg,#A7B5A2 0 20%,#C9C2DB 20% 40%,#B4A7C8 40% 60%,#7E9187 60% 80%,#FBF7F2 80% 100%);"></div>
                         <div class="swatch-overlay-badge">
                             <span><i class="fa-solid fa-palette"></i> Official Color Palette</span>
                         </div>
@@ -134,86 +166,44 @@
                 <!-- Interactive Color Selector -->
                 <div class="palette-details-card glass-card">
                     <div class="palette-intro">
-                        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Curated Color Shades</h3>
-                        <p>Click on any shade to see styling notes and color codes:</p>
+                        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Our Wedding Colour Palette</h3>
+                        <p>Explore the official wedding colours and their styling notes:</p>
                     </div>
 
                     <div class="swatches-interactive-grid" id="swatchesGrid">
-                        <!-- Swatch 1: Beige -->
-                        <div class="swatch-item active" data-name="Beige" data-sub="Warm & Soft" data-hex="#D9C3B0" data-desc="A gentle, creamy neutral that adds warmth and effortless grace to silks, linens, and tailored suits.">
-                            <div class="swatch-color" style="background-color: #D9C3B0;"></div>
-                            <div class="swatch-info">
-                                <strong>Beige</strong>
-                                <span>Warm & Soft</span>
-                            </div>
+                        <div class="swatch-item active" data-name="Sage Green" data-sub="Calm & Timeless" data-hex="#A7B5A2" data-desc="A soft, grounded green that brings natural elegance and a serene sense of occasion.">
+                            <div class="swatch-color" style="background-color: #A7B5A2;"></div>
+                            <div class="swatch-info"><strong>Sage Green</strong><span>Calm & Timeless</span></div>
                         </div>
-
-                        <!-- Swatch 2: Sand -->
-                        <div class="swatch-item" data-name="Sand" data-sub="Calm & Natural" data-hex="#C8B195" data-desc="An organic, sun-kissed earthy tone perfect for blazers, flowing gowns, and refined accessories.">
-                            <div class="swatch-color" style="background-color: #C8B195;"></div>
-                            <div class="swatch-info">
-                                <strong>Sand</strong>
-                                <span>Calm & Natural</span>
-                            </div>
+                        <div class="swatch-item" data-name="Light Lavender" data-sub="Soft & Romantic" data-hex="#C9C2DB" data-desc="A delicate lavender that adds romance, softness and graceful colour to the celebration.">
+                            <div class="swatch-color" style="background-color: #C9C2DB;"></div>
+                            <div class="swatch-info"><strong>Light Lavender</strong><span>Soft & Romantic</span></div>
                         </div>
-
-                        <!-- Swatch 3: Ivory -->
-                        <div class="swatch-item" data-name="Ivory" data-sub="Pure & Elegant" data-hex="#F5EFEB" data-desc="A radiant, soft off-white tone that complements warm chocolate tones with pure elegance.">
-                            <div class="swatch-color" style="background-color: #F5EFEB; border: 1px solid #D6BD98;"></div>
-                            <div class="swatch-info">
-                                <strong>Ivory</strong>
-                                <span>Pure & Elegant</span>
-                            </div>
+                        <div class="swatch-item" data-name="Dusty Lilac" data-sub="Refined & Dreamy" data-hex="#B4A7C8" data-desc="A muted lilac shade that complements sage green with understated sophistication.">
+                            <div class="swatch-color" style="background-color: #B4A7C8;"></div>
+                            <div class="swatch-info"><strong>Dusty Lilac</strong><span>Refined & Dreamy</span></div>
                         </div>
-
-                        <!-- Swatch 4: Cocoa -->
-                        <div class="swatch-item" data-name="Cocoa" data-sub="Rich & Smooth" data-hex="#6E473B" data-desc="A medium velvety brown with warm undertones that exudes timeless luxury and charm.">
-                            <div class="swatch-color" style="background-color: #6E473B;"></div>
-                            <div class="swatch-info">
-                                <strong>Cocoa</strong>
-                                <span>Rich & Smooth</span>
-                            </div>
+                        <div class="swatch-item" data-name="Muted Eucalyptus" data-sub="Natural & Elegant" data-hex="#7E9187" data-desc="A deeper botanical green that adds depth and balance to the palette.">
+                            <div class="swatch-color" style="background-color: #7E9187;"></div>
+                            <div class="swatch-info"><strong>Muted Eucalyptus</strong><span>Natural & Elegant</span></div>
                         </div>
-
-                        <!-- Swatch 5: Chocolate -->
-                        <div class="swatch-item" data-name="Chocolate" data-sub="Deep & Indulgent" data-hex="#4A2C21" data-desc="Deep, rich, and decadent dark brown. Excellent for tailored suits, velvet jackets, and dresses.">
-                            <div class="swatch-color" style="background-color: #4A2C21;"></div>
-                            <div class="swatch-info">
-                                <strong>Chocolate</strong>
-                                <span>Deep & Indulgent</span>
-                            </div>
-                        </div>
-
-                        <!-- Swatch 6: Espresso -->
-                        <div class="swatch-item" data-name="Espresso" data-sub="Bold & Intense" data-hex="#2C1D18" data-desc="The deepest shade of coffee brown—striking, formal, and authoritative for sophisticated refinement.">
-                            <div class="swatch-color" style="background-color: #2C1D18;"></div>
-                            <div class="swatch-info">
-                                <strong>Espresso</strong>
-                                <span>Bold & Intense</span>
-                            </div>
-                        </div>
-
-                        <!-- Swatch 7: Sugar -->
-                        <div class="swatch-item" data-name="Sugar" data-sub="Sweet & Subtle" data-hex="#F4ECE4" data-desc="A delicate creamy tone that balances darker espresso shades with soft light harmony.">
-                            <div class="swatch-color" style="background-color: #F4ECE4; border: 1px solid #D6BD98;"></div>
-                            <div class="swatch-info">
-                                <strong>Sugar</strong>
-                                <span>Sweet & Subtle</span>
-                            </div>
+                        <div class="swatch-item" data-name="Soft Ivory" data-sub="Pure & Classic" data-hex="#FBF7F2" data-desc="A warm, gentle ivory that keeps the palette light, timeless and beautifully balanced.">
+                            <div class="swatch-color" style="background-color: #FBF7F2; border: 1px solid #D8D1C8;"></div>
+                            <div class="swatch-info"><strong>Soft Ivory</strong><span>Pure & Classic</span></div>
                         </div>
                     </div>
 
                     <!-- Selected Swatch Preview Card -->
                     <div class="selected-shade-box" id="selectedShadeBox">
                         <div class="shade-header">
-                            <div class="shade-circle" id="previewShadeCircle" style="background-color: #D9C3B0;"></div>
+                            <div class="shade-circle" id="previewShadeCircle" style="background-color: #A7B5A2;"></div>
                             <div>
-                                <h4 id="previewShadeName">Beige</h4>
-                                <span class="shade-subtitle" id="previewShadeSub">Warm & Soft</span>
+                                <h4 id="previewShadeName">Sage Green</h4>
+                                <span class="shade-subtitle" id="previewShadeSub">Calm & Timeless</span>
                             </div>
-                            <button class="copy-hex-btn" id="copyHexBtn" title="Copy Color Hex"><i class="fa-regular fa-copy"></i> <span id="previewHex">#D9C3B0</span></button>
+                            <button class="copy-hex-btn" id="copyHexBtn" title="Copy Color Hex"><i class="fa-regular fa-copy"></i> <span id="previewHex">#A7B5A2</span></button>
                         </div>
-                        <p id="previewShadeDesc" class="shade-desc">A gentle, creamy neutral that adds warmth and effortless grace to silks, linens, and tailored suits.</p>
+                        <p id="previewShadeDesc" class="shade-desc">A soft, grounded green that brings natural elegance and a serene sense of occasion.</p>
                     </div>
                 </div>
             </div>
@@ -232,7 +222,7 @@
                 <div class="detail-card glass-card">
                     <div class="detail-icon"><i class="fa-solid fa-calendar-check"></i></div>
                     <h3>Date & Time</h3>
-                    <p class="detail-highlight" id="displayFullDate">Wednesday, 6 January 2027</p>
+                    <p class="detail-highlight" id="displayFullDate">Monday, 22 February 2027</p>
                     <p class="detail-sub" id="displayTime">10:00 AM – 5:00 PM</p>
                     <span class="tag-badge">Full Day Celebration</span>
                 </div>
@@ -241,7 +231,7 @@
                 <div class="detail-card glass-card">
                     <div class="detail-icon"><i class="fa-solid fa-hourglass-half"></i></div>
                     <h3>RSVP Deadline</h3>
-                    <p class="detail-highlight">20 December 2026</p>
+                    <p class="detail-highlight">31 January 2027</p>
                     <p class="detail-sub">Please confirm attendance on or before this date.</p>
                     <span class="tag-badge gold-tag">Confirmation Required</span>
                 </div>
@@ -250,9 +240,18 @@
                 <div class="detail-card glass-card">
                     <div class="detail-icon"><i class="fa-solid fa-vest-patches"></i></div>
                     <h3>Dress Code</h3>
-                    <p class="detail-highlight">Brown Shades & Formal Elegance</p>
-                    <p class="detail-sub">Beige, Sand, Cocoa, Chocolate, Espresso, Ivory & Sugar.</p>
+                    <p class="detail-highlight">Elegant Lavender & Sage Green</p>
+                    <p class="detail-sub">Soft Lavender, Dusty Lilac, Sage Green, Muted Eucalyptus & Soft Ivory.</p>
                     <span class="tag-badge">Formal Attire</span>
+                </div>
+
+                <!-- Venue Card -->
+                <div class="detail-card glass-card">
+                    <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Wedding Venue</h3>
+                    <p class="detail-highlight">Blissful Barn</p>
+                    <p class="detail-sub">Harare, Zimbabwe</p>
+                    <span class="tag-badge">Celebration Venue</span>
                 </div>
 
                 <!-- Strict Policy Card -->
@@ -260,7 +259,7 @@
                     <div class="detail-icon"><i class="fa-solid fa-shield-heart"></i></div>
                     <h3>Event Policy</h3>
                     <p class="detail-highlight">Strictly by Invitation Only</p>
-                    <p class="detail-sub">Strictly No Children permitted.</p>
+                    <p class="detail-sub">We look forward to celebrating with you.</p>
                     <span class="tag-badge alert-tag">Strict Protocol</span>
                 </div>
             </div>
@@ -275,41 +274,41 @@
             </div>
 
             <div class="contacts-grid">
-                <!-- Contact 1: Rufaro Govere -->
+                <!-- Contact 1: Levi Bakacheza -->
                 <div class="contact-card glass-card">
                     <div class="contact-avatar">
                         <i class="fa-solid fa-user-check"></i>
                     </div>
                     <div class="contact-info">
-                        <h3>Rufaro Govere</h3>
+                        <h3>Levi Bakacheza</h3>
                         <p class="contact-role">RSVP Coordinator</p>
-                        <a href="tel:+263773571221" class="contact-phone"><i class="fa-solid fa-phone"></i> +263 77 357 1221</a>
+                        <a href="tel:+263783439764" class="contact-phone"><i class="fa-solid fa-phone"></i> +263 78 343 9764</a>
                     </div>
                     <div class="contact-actions">
-                        <a href="https://wa.me/263773571221?text=Hello%20Rufaro,%20I%20am%20messaging%20regarding%20the%20wedding%20of%20Takudzwa%20Mwashita%20and%20Hulder%20Jongwe." target="_blank" class="btn-whatsapp">
+                        <a href="https://wa.me/263783439764?text=Hello%20Levi,%20I%20am%20messaging%20regarding%20the%20wedding%20of%20Samuel%20Bakacheza%20and%20Shiloh%20Mudiwa." target="_blank" rel="noopener" class="btn-whatsapp">
                             <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
                         </a>
-                        <a href="tel:+263773571221" class="btn-call">
+                        <a href="tel:+263783439764" class="btn-call">
                             <i class="fa-solid fa-phone"></i> Direct Call
                         </a>
                     </div>
                 </div>
 
-                <!-- Contact 2: Hulder Jongwe -->
+                <!-- Contact 2: Billionaire Shepherd Mudiwa -->
                 <div class="contact-card glass-card">
                     <div class="contact-avatar">
                         <i class="fa-solid fa-heart-circle-check"></i>
                     </div>
                     <div class="contact-info">
-                        <h3>Hulder Jongwe</h3>
+                        <h3>Billionaire Shepherd Mudiwa</h3>
                         <p class="contact-role">RSVP Coordinator</p>
-                        <a href="tel:+263787896967" class="contact-phone"><i class="fa-solid fa-phone"></i> +263 78 789 6967</a>
+                        <a href="tel:+263776122670" class="contact-phone"><i class="fa-solid fa-phone"></i> +263 77 612 2670</a>
                     </div>
                     <div class="contact-actions">
-                        <a href="https://wa.me/263787896967?text=Hello%20Hulder,%20I%20am%20messaging%20regarding%20the%20wedding%20of%20Takudzwa%20Mwashita%20and%20Hulder%20Jongwe." target="_blank" class="btn-whatsapp">
+                        <a href="https://wa.me/263776122670?text=Hello%20Shepherd,%20I%20am%20messaging%20regarding%20the%20wedding%20of%20Samuel%20Bakacheza%20and%20Shiloh%20Mudiwa." target="_blank" rel="noopener" class="btn-whatsapp">
                             <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
                         </a>
-                        <a href="tel:+263787896967" class="btn-call">
+                        <a href="tel:+263776122670" class="btn-call">
                             <i class="fa-solid fa-phone"></i> Direct Call
                         </a>
                     </div>
@@ -323,7 +322,7 @@
                 <div class="rsvp-header">
                     <span class="sub-header">YOUR RESPONSE IS REQUESTED</span>
                     <h2>RSVP Portal</h2>
-                    <p>Kindly reply by <strong id="displayDeadlineText">20 December 2026</strong> so we can reserve your seat.</p>
+                    <p>Kindly reply by <strong id="displayDeadlineText">31 January 2027</strong> so we can reserve your seat.</p>
                 </div>
 
                 <form id="weddingRsvpForm" class="rsvp-form">
@@ -385,7 +384,7 @@
                         <label class="checkbox-container">
                             <input type="checkbox" id="policyAcknowledge" required>
                             <span class="checkmark"></span>
-                            <span class="checkbox-label">I acknowledge that this event is <strong>strictly by invitation only</strong> and <strong>strictly no children</strong> are permitted.</span>
+                            <span class="checkbox-label">I acknowledge that this celebration is strictly by invitation only.</span>
                         </label>
                     </div>
 
@@ -410,13 +409,13 @@
         <!-- COUPLE'S BLESSING & SIGNATURE -->
         <section class="story-section">
             <div class="story-card glass-card">
-                <div class="story-monogram">T & H</div>
+                <div class="story-monogram">S & S</div>
                 <h2>"Two Hearts, One Sacred Covenant"</h2>
                 <p>We are overwhelmingly grateful for your love, support, and prayers as we begin our lifetime of unity, laughter, and joy together.</p>
                 <div class="couple-signature">
                     <span>With All Our Love,</span>
                     <h3>Samuel Bakacheza & Shiloh Mudiwa</h3>
-                    <p class="signature-date">6 January 2027</p>
+                    <p class="signature-date">22 February 2027</p>
                 </div>
             </div>
         </section>
@@ -432,13 +431,13 @@
                     <div class="ticket-receipt" id="ticketReceipt">
                         <div class="ticket-header">
                             <span class="ticket-brand">WEDDING RSVP TICKET</span>
-                            <span class="ticket-code" id="ticketCode">TH-2027</span>
+                            <span class="ticket-code" id="ticketCode">SS-2027</span>
                         </div>
                         <div class="ticket-body">
                             <h4>Samuel Bakacheza & Shiloh Mudiwa</h4>
                             <p id="ticketStatus">Status: Attending with Joy ✨</p>
                             <p id="ticketDetails">Seats: 1 | 22 February 2027 (10:00 AM – 5:00 PM)</p>
-                            <p class="ticket-notice"><i class="fa-solid fa-shield"></i> Strictly by Invitation Only • Strictly No Children</p>
+                            <p class="ticket-notice"><i class="fa-solid fa-shield"></i> Strictly by Invitation Only</p>
                         </div>
                     </div>
 
@@ -463,7 +462,7 @@
     <!-- Footer -->
     <footer class="main-footer">
         <p>Crafted with love for the Wedding of <strong>Samuel Bakacheza & Shiloh Mudiwa</strong></p>
-        <p class="footer-sub">Lavender and Sage Green Wealth Theme • 22 February 2027 (10:00 AM – 5:00 PM</p>
+        <p class="footer-sub">Lavender & Sage Green • Blissful Barn, Harare • 22 February 2027 • 10:00 AM – 5:00 PM</p>
     </footer>
 
     <div class="audio-control" id="audioControl" title="Toggle Wedding Music">
