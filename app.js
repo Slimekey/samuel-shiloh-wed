@@ -168,13 +168,13 @@ function initInvitationGate() {
    1. STATE MANAGEMENT & UI UPDATE
    ========================================== */
 function getWeddingState() {
-    const saved = safeStorage.getItem('takudzwa_hulder_wedding_state_v3');
+    const saved = safeStorage.getItem('samuel_shiloh_wedding_state_v3');
     try { return saved ? Object.assign({}, defaultWeddingState, JSON.parse(saved)) : defaultWeddingState; }
     catch (_) { return defaultWeddingState; }
 }
 
 function saveWeddingState(state) {
-    safeStorage.setItem('takudzwa_hulder_wedding_state_v3', JSON.stringify(state));
+    safeStorage.setItem('samuel_shiloh_wedding_state_v3', JSON.stringify(state));
     updateUIWithState(state);
     setupMusicSource(state.songUrl);
 }
@@ -337,12 +337,12 @@ function initImageZoom() {
    5. RSVP FORM & GUEST MANAGEMENT
    ========================================== */
 function getGuestList() {
-    const stored = safeStorage.getItem('takudzwa_hulder_wedding_guests_v3');
+    const stored = safeStorage.getItem('samuel_shiloh_wedding_guests_v3');
     return stored ? JSON.parse(stored) : [];
 }
 
 function saveGuestList(list) {
-    safeStorage.setItem('takudzwa_hulder_wedding_guests_v3', JSON.stringify(list));
+    safeStorage.setItem('samuel_shiloh_wedding_guests_v3', JSON.stringify(list));
 }
 
 function initRsvpForm() {
@@ -401,7 +401,7 @@ function initRsvpForm() {
             }
 
             const guestEntry = {
-                id: rsvpIdentity('takudzwa_hulder_rsvp_request'),
+                id: rsvpIdentity('samuel_shiloh_rsvp_request'),
                 name,
                 attendance: isAttending ? 'Attending' : 'Declined',
                 guestsCount,
@@ -423,7 +423,7 @@ function initRsvpForm() {
                     },
                     body: JSON.stringify({
                         ...guestEntry,
-                        browserId: rsvpIdentity('takudzwa_hulder_browser_id'),
+                        browserId: rsvpIdentity('samuel_shiloh_browser_id'),
                         acknowledged: true
                     })
                 });
@@ -765,7 +765,7 @@ function initCardFraming() {
     window.addEventListener('resize', fit);
     fit();
 }
-const RSVP_COMPLETED_KEY = 'takudzwa_hulder_rsvp_completed';
+const RSVP_COMPLETED_KEY = 'samuel_shiloh_rsvp_completed';
 let rsvpCompletedInMemory = false;
 function hasSubmittedRsvp() {
     if (rsvpCompletedInMemory) return true;
