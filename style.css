@@ -1,39 +1,46 @@
 /* ==========================================================================
-   TAKUDZWA MWASHITA & HULDAH JONGWE WEDDING INVITATION & RSVP STYLES
-   Theme: Luxury Brown Shades, Rustic Table Flatlay, Pampas & Gold
+   SAMUEL BAKACHEZA & SHILOH MUDIWA WEDDING INVITATION & RSVP STYLES
+   Theme: Luxury Lavender, Sage Green, Soft Ivory & Champagne Gold
    Layout: Viewport-Fitted Clean Sections (Each function fits on the screen)
    ========================================================================== */
 
 :root {
-    /* Rich Brown Shades Palette */
-    --color-espresso: #2C1D18;
-    --color-chocolate: #4A2C21;
-    --color-cocoa: #6E473B;
-    --color-terracotta: #8C563D;
-    --color-sand: #C8B195;
-    --color-beige: #D9C3B0;
-    --color-sugar: #F4ECE4;
-    --color-ivory: #F5EFEB;
-    --color-parchment: #FAF6F0;
-    
-    /* Gold & Accents */
-    --color-gold: #C59B27;
-    --color-gold-light: #E5C568;
-    --color-gold-dark: #977313;
-    
+    /* Samuel & Shiloh — Lavender, Sage & Ivory Wedding Palette */
+    --color-ivory: #FBF7F2;
+    --color-sugar: #FBF7F2;
+    --color-parchment: #F7F2EC;
+    --color-beige: #E8E0D8;
+    --color-sand: #D8D0C6;
+
+    --color-lavender: #C9C2DB;
+    --color-dusty-lilac: #B4A7C8;
+    --color-sage: #A7B5A2;
+    --color-eucalyptus: #7E9187;
+
+    /* Deep botanical tones for readable text and premium contrast */
+    --color-espresso: #26352D;
+    --color-chocolate: #34443A;
+    --color-cocoa: #536457;
+    --color-terracotta: #8A776B;
+
+    /* Champagne gold accents */
+    --color-gold: #B99A5B;
+    --color-gold-light: #E4D2A7;
+    --color-gold-dark: #927443;
+
     /* Text Colors */
-    --text-primary: #2C1D18;
-    --text-secondary: #5E3B2B;
-    --text-muted: #7A665A;
-    --text-light: #FAF6F0;
+    --text-primary: #26352D;
+    --text-secondary: #536457;
+    --text-muted: #788278;
+    --text-light: #FBF7F2;
 
     /* Glassmorphism & UI */
-    --card-bg: rgba(254, 252, 248, 0.95);
-    --card-dark-bg: rgba(38, 24, 20, 0.92);
-    --card-border: rgba(197, 155, 39, 0.4);
-    --shadow-soft: 0 8px 24px rgba(25, 14, 11, 0.25);
-    --shadow-gold: 0 12px 30px rgba(197, 155, 39, 0.25);
-    --shadow-deep: 0 20px 45px rgba(16, 8, 6, 0.5);
+    --card-bg: rgba(251, 247, 242, 0.96);
+    --card-dark-bg: rgba(38, 53, 45, 0.93);
+    --card-border: rgba(185, 154, 91, 0.42);
+    --shadow-soft: 0 8px 24px rgba(38, 53, 45, 0.13);
+    --shadow-gold: 0 12px 30px rgba(185, 154, 91, 0.20);
+    --shadow-deep: 0 20px 45px rgba(30, 42, 35, 0.28);
     --radius-sm: 6px;
     --radius-md: 12px;
     --radius-lg: 18px;
@@ -43,7 +50,7 @@
     --font-heading: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
     --font-script: 'Alex Brush', cursive;
     --font-body: 'Montserrat', sans-serif;
-    
+
     --transition-fast: 0.2s ease;
     --transition-smooth: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -63,7 +70,7 @@ html {
 body {
     font-family: var(--font-body);
     background: 
-        linear-gradient(rgba(24, 14, 11, 0.45), rgba(24, 14, 11, 0.60)),
+        linear-gradient(rgba(38, 53, 45, 0.28), rgba(38, 53, 45, 0.38)),
         url('assets/page_background.jpg');
     background-size: cover;
     background-position: center top;
@@ -120,7 +127,7 @@ h1, h2, h3, h4 {
 
 .audio-control button:hover {
     transform: translateY(-2px) scale(1.04);
-    background: linear-gradient(135deg, var(--color-chocolate), var(--color-espresso));
+    background: linear-gradient(135deg, var(--color-eucalyptus), var(--color-espresso));
     box-shadow: 0 8px 18px rgba(197, 155, 39, 0.4);
 }
 
@@ -130,7 +137,7 @@ h1, h2, h3, h4 {
     justify-content: space-between;
     align-items: center;
     padding: 8px 28px;
-    background: rgba(30, 16, 12, 0.95);
+    background: rgba(38, 53, 45, 0.96);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(197, 155, 39, 0.35);
     position: sticky;
@@ -224,7 +231,7 @@ h1, h2, h3, h4 {
 }
 
 .btn-secondary-brown, .btn-primary-brown {
-    background: linear-gradient(135deg, var(--color-chocolate), var(--color-espresso));
+    background: linear-gradient(135deg, var(--color-eucalyptus), var(--color-espresso));
     color: var(--color-gold-light);
     padding: 9px 18px;
     border-radius: var(--radius-full);
@@ -243,9 +250,9 @@ h1, h2, h3, h4 {
 
 .btn-secondary-brown:hover, .btn-primary-brown:hover {
     transform: translateY(-2px);
-    background: linear-gradient(135deg, var(--color-espresso), #19100d);
+    background: linear-gradient(135deg, var(--color-espresso), #26352D);
     color: #fff;
-    box-shadow: 0 6px 15px rgba(30, 16, 12, 0.4);
+    box-shadow: 0 6px 15px rgba(38, 53, 45, 0.28);
 }
 
 .btn-outline-gold {
@@ -336,7 +343,7 @@ section {
 .section-header {
     text-align: center;
     margin-bottom: 20px;
-    background: rgba(36, 21, 17, 0.82);
+    background: rgba(52, 68, 58, 0.88);
     padding: 10px 20px;
     border-radius: var(--radius-md);
     border: 1px solid rgba(197, 155, 39, 0.35);
@@ -396,9 +403,9 @@ section {
     border-radius: var(--radius-lg);
     overflow: hidden;
     border: 2px solid var(--color-gold);
-    box-shadow: 0 20px 50px rgba(14, 7, 4, 0.75), 0 0 35px rgba(197, 155, 39, 0.3);
+    box-shadow: 0 20px 50px rgba(30, 42, 35, 0.30), 0 0 35px rgba(197, 155, 39, 0.3);
     transition: var(--transition-smooth);
-    background: #2A1713;
+    background: #34443A;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -408,7 +415,7 @@ section {
 
 .hero-card-frame:hover {
     transform: translateY(-3px) scale(1.01);
-    box-shadow: 0 24px 55px rgba(14, 7, 4, 0.85), 0 0 40px rgba(197, 155, 39, 0.4);
+    box-shadow: 0 24px 55px rgba(30, 42, 35, 0.38), 0 0 40px rgba(197, 155, 39, 0.4);
 }
 
 .official-card-img {
@@ -422,12 +429,12 @@ section {
 
 /* Sleek Floating Glass Bar below the Card */
 .glass-bar {
-    background: rgba(30, 16, 12, 0.94);
+    background: rgba(38, 53, 45, 0.95);
     border: 1px solid rgba(197, 155, 39, 0.45);
     border-radius: 18px;
     backdrop-filter: blur(14px);
     padding: 14px 16px;
-    box-shadow: 0 8px 24px rgba(14, 7, 4, 0.55);
+    box-shadow: 0 8px 24px rgba(30, 42, 35, 0.22);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -560,7 +567,7 @@ section {
 }
 
 /* ==========================================================================
-   2. BROWN SHADES & DRESS CODE PALETTE SECTION - COMPACT FIT
+   2. LAVENDER & SAGE GREEN DRESS CODE PALETTE SECTION - COMPACT FIT
    ========================================================================== */
 .palette-container {
     display: grid;
@@ -580,13 +587,13 @@ section {
     border-radius: var(--radius-md);
     overflow: hidden;
     border: 2px solid var(--color-gold);
-    box-shadow: 0 16px 36px rgba(16, 8, 5, 0.5);
+    box-shadow: 0 16px 36px rgba(30, 42, 35, 0.22);
     transition: var(--transition-smooth);
 }
 
 .swatch-image-wrapper:hover {
     transform: translateY(-3px);
-    box-shadow: 0 20px 40px rgba(16, 8, 5, 0.65);
+    box-shadow: 0 20px 40px rgba(30, 42, 35, 0.30);
 }
 
 .swatch-img {
@@ -601,7 +608,7 @@ section {
     position: absolute;
     top: 10px;
     right: 10px;
-    background: rgba(44, 29, 24, 0.88);
+    background: rgba(52, 68, 58, 0.90);
     color: var(--color-gold-light);
     padding: 4px 10px;
     border-radius: var(--radius-full);
@@ -657,7 +664,7 @@ section {
 .swatch-item.active {
     border-color: var(--color-chocolate);
     background: var(--color-sugar);
-    box-shadow: 0 3px 10px rgba(74, 44, 33, 0.2);
+    box-shadow: 0 3px 10px rgba(83, 100, 87, 0.18);
     transform: scale(1.02);
 }
 
@@ -840,7 +847,7 @@ section {
 .contact-avatar {
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, var(--color-chocolate), var(--color-espresso));
+    background: linear-gradient(135deg, var(--color-eucalyptus), var(--color-espresso));
     color: var(--color-gold-light);
     border-radius: 50%;
     display: flex;
@@ -848,7 +855,7 @@ section {
     justify-content: center;
     font-size: 1.35rem;
     margin-bottom: 10px;
-    box-shadow: 0 4px 12px rgba(44, 29, 24, 0.25);
+    box-shadow: 0 4px 12px rgba(38, 53, 45, 0.20);
 }
 
 .contact-info h3 {
@@ -1167,7 +1174,7 @@ section {
 }
 
 .main-footer {
-    background: rgba(22, 12, 9, 0.96);
+    background: rgba(38, 53, 45, 0.97);
     color: var(--color-sugar);
     text-align: center;
     padding: 18px 16px;
@@ -1193,7 +1200,7 @@ section {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(16, 8, 6, 0.82);
+    background: rgba(30, 42, 35, 0.78);
     backdrop-filter: blur(8px);
     display: flex;
     align-items: center;
@@ -1203,7 +1210,7 @@ section {
 }
 
 .modal-card {
-    background: #FFFDF9;
+    background: #FBF7F2;
     border: 2px solid var(--color-gold);
     border-radius: var(--radius-lg);
     max-width: 640px;
@@ -1362,7 +1369,7 @@ section {
 .image-zoom-card {
     max-width: 900px;
     padding: 10px;
-    background: #24140F;
+    background: #26352D;
 }
 
 .zoom-close-btn {
@@ -1388,7 +1395,7 @@ section {
     transform: translate(-50%, -50%);
     width: 90%;
     max-width: 500px;
-    background: #FFFDF9;
+    background: #FBF7F2;
     border: 2px solid var(--color-gold);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-deep);
