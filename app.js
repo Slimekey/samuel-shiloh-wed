@@ -33,17 +33,17 @@ function rsvpIdentity(key) {
 
 // Initial Default State
 const defaultWeddingState = {
-    groom: 'Takudzwa Mwashita',
-    bride: 'Hulder Jongwe',
-    date: '2027-01-06T10:00:00',
+    groom: 'Samuel Bakacheza',
+    bride: 'Shiloh Mudiwa',
+    date: '2027-02-22T10:00:00',
     timeText: '10:00 AM – 5:00 PM',
-    rsvpDeadline: '2026-12-20',
-    venue: 'To be announced / Private Venue',
+    rsvpDeadline: '2027-01-31',
+    venue: 'Blissful Barn',
     location: 'Harare, Zimbabwe',
-    dressCode: 'Brown Shades & Formal Elegance',
-    dressDesc: 'Beige, Sand, Cocoa, Chocolate, Espresso, Ivory & Sugar.',
-    songUrl: 'https://youtu.be/JiZ9TJPTHaM?list=RDJiZ9TJPTHaM',
-    note: 'Strictly by invitation only & Strictly No Children'
+    dressCode: 'Elegant Lavender & Sage Green',
+    dressDesc: 'Soft Lavender, Dusty Lilac, Sage Green, Muted Eucalyptus & Soft Ivory. Elegant, refined and timeless.',
+    songUrl: 'https://youtu.be/Z6CsCA-7eEs?list=RDEMvmk0_gF0wK_SsLCqHkmAVQ',
+    note: 'Strictly by invitation only'
 };
 
 // Global YouTube Player variables
