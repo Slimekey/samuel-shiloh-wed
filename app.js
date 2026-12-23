@@ -305,7 +305,7 @@ function initImageZoom() {
     if (cardTrigger) {
         cardTrigger.addEventListener('click', () => {
             zoomedImg.src = 'assets/wedding_card_titlecase.png';
-            zoomedImg.alt = 'Takudzwa & Hulder Wedding Invitation Card';
+            zoomedImg.alt = 'Samuel & Shiloh Wedding Invitation Card';
             zoomModal.style.display = 'flex';
         });
     }
@@ -488,7 +488,7 @@ function showConfirmationModal(guest) {
         confTitle.textContent = 'RSVP Confirmed with Joy!';
         confMsg.innerHTML = `We are delighted to celebrate with you, <strong>${guest.name}</strong>!`;
         ticketStatus.textContent = 'Status: Confirmed Guest ✨';
-        ticketDetails.textContent = `Seats: ${guest.guestsCount} | 6 Jan 2027 (10:00 AM – 5:00 PM)`;
+        ticketDetails.textContent = `Seats: ${guest.guestsCount} | 22 February 2027 (10:00 AM – 5:00 PM)`;
         
         if (typeof confetti === 'function') {
             confetti({
@@ -502,7 +502,7 @@ function showConfirmationModal(guest) {
         confTitle.textContent = 'Response Recorded';
         confMsg.innerHTML = `Thank you for letting us know, <strong>${guest.name}</strong>. You will be dearly missed!`;
         ticketStatus.textContent = 'Status: Regretfully Declined';
-        ticketDetails.textContent = `Sending Love to Takudzwa & Hulder`;
+        ticketDetails.textContent = `Sending Love to Samuel & Shiloh`;
     }
 
     confModal.style.display = 'flex';
@@ -537,8 +537,8 @@ function initCalendarLinks() {
         });
     }
 
-    const title = encodeURIComponent('Wedding: Takudzwa Mwashita & Hulder Jongwe');
-    const details = encodeURIComponent('Wedding Celebration for Takudzwa Mwashita and Hulder Jongwe.\nTime: 10:00 AM – 5:00 PM.\nStrictly by invitation only & Strictly No Children.\nDress Code: Brown Shades & Formal Elegance.');
+    const title = encodeURIComponent('Wedding: Samuel Bakacheza & Shiloh Mudiwa');
+    const details = encodeURIComponent('Wedding Celebration for Samuel Bakacheza & Shiloh Mudiwa.\nTime: 10:00 AM – 5:00 PM.\nStrictly by invitation only .\nDress Code: Lavender Shades & Formal Elegance.');
     const location = encodeURIComponent('Harare, Zimbabwe');
     const dates = '20270106T080000Z/20270106T150000Z';
 
