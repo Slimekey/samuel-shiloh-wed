@@ -42,7 +42,7 @@ const defaultWeddingState = {
     location: 'Harare, Zimbabwe',
     dressCode: 'Elegant Lavender & Sage Green',
     dressDesc: 'Soft Lavender, Dusty Lilac, Sage Green, Muted Eucalyptus & Soft Ivory. Elegant, refined and timeless.',
-    songUrl: 'https://youtu.be/Z6CsCA-7eEs?list=RDEMvmk0_gF0wK_SsLCqHkmAVQ',
+    songUrl: 'https://youtu.be/2FZAl-4lP2Y?list=PL0005A01F6A5448C8',
     note: 'Strictly by invitation only'
 };
 
