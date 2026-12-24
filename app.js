@@ -1,7 +1,7 @@
 /**
  * SAMUEL BAKACHEZA & SHILOH MUDIWA - RSVP WEDDING PORTAL
  * Date: 22 February 2027 (10:00 AM – 5:00 PM)
- * RSVP Deadline: 31 January 2026
+ * RSVP Deadline: 20 January 2026
  * Contacts: Levi Bakachesa (+263783439764) & Billionaire Shepherd Mudiwa (+263776122670)
  * Strictly by invitation only 
  */
@@ -37,7 +37,7 @@ const defaultWeddingState = {
     bride: 'Shiloh Mudiwa',
     date: '2027-02-22T10:00:00',
     timeText: '10:00 AM – 5:00 PM',
-    rsvpDeadline: '2027-01-31',
+    rsvpDeadline: '2027-01-20',
     venue: 'Blissful Barn',
     location: 'Harare, Zimbabwe',
     dressCode: 'Elegant Lavender & Sage Green',
